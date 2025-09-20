@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css?family=Roboto+Mono&subset=cyrillic');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto Mono', monospace;
+}
+
+body{
+    background-color: #37353E;
+
+}
+
+.main-container{
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.ta-wrapper{
+    background-color: #715A5A;
+    color: white;
+    padding: 20px;
+    border: 8px solid rgba(0, 0, 0, 0.2);
+    box-shadow: 0 0 0 7px rgba(0, 0, 0, 0.2);
+    height: 70vh;
+}
+
+.heading h1{
+    font-size: 24px;
+    color:#D3DAD9;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.input-wrapper{
+    margin-bottom: 10px;
+    display: flex;
+    
+}
+.input-wrapper input{
+    outline: none;
+    flex: 1;
+    border: 0;
+    height: 30px;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-radius: 6px;
+    background-color: #D3DAD9;
+}
+.input-wrapper button{
+    background-color: #44444E;
+    color: #D3DAD9;
+    margin-left: 10px;
+    border: 0;
+    padding: 7px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.btns {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+.btns svg{
+    fill: #D3DAD9;
+    padding:0;
+    height: 25px;
+    cursor: pointer;
+}
+.text.done {
+    text-decoration: line-through;
+    color: #aaa;
+    opacity: 0.7;
+}
+
+.todo-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(255,255,255,0.04);
+    border-radius: 6px;
+    padding: 6px 10px;
+    margin-bottom: 10px;
+    gap: 10px;
+}
+
+.todo-content {
+    flex: 1;
+    display: flex;
+    align-items: center;
+}
+
+.todo-content input.text {
+    background: transparent;
+    border: none;
+    color: #D3DAD9;
+    font-size: 1rem;
+    width: 100%;
+    padding: 4px 0;
+    outline: none;
+}
+
+.btns {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 0;
+}
+
+
+.todo-list {
+    max-height: 350px;      
+    overflow-y: auto;
+    padding-right: 6px;     
+    margin-top: 10px;
+    scrollbar-width: thin; 
+}
+
+.todo-list::-webkit-scrollbar {
+    width: 6px;
+    background: #715A5A;
+}
+.todo-list::-webkit-scrollbar-thumb {
+    background: #44444E;
+    border-radius: 4px;
+}
